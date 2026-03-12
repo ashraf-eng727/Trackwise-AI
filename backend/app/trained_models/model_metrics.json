@@ -1,0 +1,14 @@
+{
+  "rmse": 1.586877114799689,
+  "r2_score": 0.9245116505231434,
+  "features": [
+    "distance_km",
+    "package_weight",
+    "package_type",
+    "traffic_density",
+    "weather_score",
+    "day_of_week",
+    "hour_of_day"
+  ],
+  "n_samples": 4000
+}

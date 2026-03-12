@@ -1,0 +1,31 @@
+# Minimal dependencies to get backend running
+# Core FastAPI
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+python-dotenv==1.0.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# Firebase
+firebase-admin==6.4.0
+
+# Basic utilities (for now)
+httpx==0.26.0
+requests==2.31.0
+python-dateutil==2.8.2
+pytz==2024.1
+
+# QR Code
+qrcode[pil]==7.4.2
+Pillow==10.2.0
+
+# For JWT
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# ML (will install later if needed)
+# scikit-learn
+# pandas
+# numpy
+# joblib

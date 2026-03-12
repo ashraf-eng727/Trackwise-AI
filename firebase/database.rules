@@ -1,0 +1,10 @@
+{
+  "rules": {
+    "live_locations": {
+      "$deliveryPersonId": {
+        ".read": "auth != null",
+        ".write": "auth != null && auth.uid == $deliveryPersonId"
+      }
+    }
+  }
+}
