@@ -1,45 +1,35 @@
-# Python dependencies for FastAPI backend
+# FastAPI Backend
 fastapi==0.109.0
 uvicorn[standard]==0.27.0
 python-multipart==0.0.6
+
+# Security
 python-jose[cryptography]==3.3.0
 passlib[bcrypt]==1.7.4
 python-dotenv==1.0.0
+
+# Data validation
 pydantic==2.5.3
 pydantic-settings==2.1.0
 
 # Firebase
 firebase-admin==6.4.0
 
-# Database & async
+# Database
 motor==3.3.2
 pymongo==4.6.1
 
-# Machine Learning
-scikit-learn==1.4.0
-pandas==2.2.0
-numpy==1.26.3
-joblib==1.3.2
-
-# NLP
-spacy==3.7.2
-sentence-transformers==2.3.1
-transformers==4.37.0
-torch==2.1.2
-
-# APIs & HTTP
+# HTTP
 httpx==0.26.0
 requests==2.31.0
 aiohttp==3.9.1
 
-# QR Code
+# QR generation
 qrcode[pil]==7.4.2
 Pillow==10.2.0
 
 # Utilities
 python-dateutil==2.8.2
 pytz==2024.1
-
-# Testing
-pytest==7.4.4
-pytest-asyncio==0.23.3
+joblib==1.3.2
+numpy==1.26.3
